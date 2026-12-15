@@ -1,5 +1,5 @@
 Pokepark Wii: Pikachu's Adventure  
-[![Build Status]][actions] [![Code Progress]][progress] [![Data Progress]][progress] [![Discord Badge]][discord]
+[![Build Status]][actions] [![Code Progress]][progress] [![Data Progress]][progress]
 =============
 
 <!--
@@ -14,11 +14,6 @@ See https://decomp.dev/api for an API overview.
 [Code Progress]: https://decomp.dev/SephDB/pokepark-wii-decomp.svg?mode=shield&measure=code&label=Code
 [Data Progress]: https://decomp.dev/SephDB/pokepark-wii-decomp.svg?mode=shield&measure=data&label=Data
 [progress]: https://decomp.dev/SephDB/pokepark-wii-decomp
-<!--
-Replace with your Discord server's ID and invite URL.
--->
-[Discord Badge]: https://img.shields.io/discord/727908905392275526?color=%237289DA&logo=discord&logoColor=%23FFFFFF
-[discord]: https://discord.gg/hKx3FJJgrV
 
 A work-in-progress decompilation of Pokepark Wii.
 
